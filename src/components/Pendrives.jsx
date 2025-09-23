@@ -13,7 +13,7 @@ const Pendrives = () => {
 
   useEffect(() => {
     const fetchProducts = async () => {
-      const data = await getProducts("pendrives"); // Fetch only pendrive category
+      const data = await getProducts("booking"); // Fetch only pendrive category
       setProducts(data);
     };
     fetchProducts();

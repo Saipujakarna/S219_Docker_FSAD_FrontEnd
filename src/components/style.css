@@ -12,7 +12,7 @@
 }
 .header{
     grid-area: header;
-    background: #333;
+    background: #5a5df4;
     color: white;
     display: flex;
     align-items: center;
@@ -22,7 +22,7 @@
 
 .sidebar {
     grid-area: sidebar;
-    background: #c5c0c0;
+    background: #f17bae;
     padding: 20px;
   }
 

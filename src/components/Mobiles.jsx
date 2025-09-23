@@ -13,7 +13,7 @@ const Mobiles = () => {
 
   useEffect(() => {
     const fetchProducts = async () => {
-      const data = await getProducts("mobiles"); // Fetch only mobile category
+      const data = await getProducts("cars"); // Fetch only mobile category
       setProducts(data);
     };
     fetchProducts();

@@ -29,7 +29,7 @@ function App() {
           <Route path="home" element={<Home />} />
           <Route path="about-us" element={<AboutUs />} />
           <Route path="computers" element={<Computers />} />
-          <Route path="mobiles" element={<Mobiles />} />
+          <Route path="mobile" element={<Mobiles />} />
           <Route path="laptops" element={<Laptops />} />
           <Route path="pendrives" element={<Pendrives />} />
           <Route path="login" element={<Login />} />
